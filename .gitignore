@@ -1,0 +1,13 @@
+# 忽略.env文件（核心）
+.env
+
+# 可选：补充常见的敏感/无用文件忽略（新手推荐加）
+# Python 依赖包
+__pycache__/
+*.py[cod]
+venv/
+# 日志文件
+*.log
+# 编辑器配置
+.idea/
+.vscode/
